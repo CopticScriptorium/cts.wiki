@@ -1,5 +1,7 @@
 List available as JSON from http://coptic.aweb.io/api/urns
 
+Table of URNs for review and to be tweaked and changed as necessary:
+
 urn:cts:copticLit:shenoute.A22
 urn:cts:copticLit:shenoute.A22:MONB.YA
 urn:cts:copticLit:shenoute.A22:MONB.YA:ya421-428
