@@ -1,1 +1,1 @@
-[URN table for review]
+[URN table for review](https://github.com/CopticScriptorium/cts/wiki/URN-Table)
